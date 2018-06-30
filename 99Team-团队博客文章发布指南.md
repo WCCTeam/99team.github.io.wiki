@@ -1,8 +1,6 @@
 ## 简介
 
-博客与之前的专题都是基于`hexo`，所以相关文件结构与用法可以查看这篇[使用 Hexo 构建专题](http://note.youdao.com/share/?id=2b5b8b048c03722440f10529cd51e8a0&type=notebook#/9A1BD88E258E4B7783FED033B378213A)（请在新窗口中打开）。
-
-[团队博客仓库地址](https://github.com/99team/99team.github.io)
+博客与之前的专题都是基于`hexo`，所以相关文件结构与用法可以查看这篇[使用 Hexo 构建专题]。
 
 ## 一、Fork 项目
 
